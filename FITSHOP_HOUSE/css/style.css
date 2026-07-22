@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+
+    background-image:url('../images/background_fitshop.jpeg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.login-box{
+    width:350px;
+    background:rgba(255,255,255,0.9);
+    padding:30px;
+    margin:100px auto;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.login-box h1{
+    color:#2563eb;
+    margin-bottom:5px;
+}
+
+.login-box h3{
+    color:#666;
+    margin-bottom:25px;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+label{
+    font-weight:bold;
+}
+.dashboard{
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    background: #ff4d4d;
+    color: white;
+}
